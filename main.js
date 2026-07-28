@@ -426,7 +426,7 @@ const PACOTES_DATA = {
         img: 'https://i.imgur.com/lo2qfjT.png',
         imgPos: 'center 25%',
         desc: 'Os Titãs dos Bullhorns impõem presença com 1,85m de altura, força acima da média e resistência incomum. Representam a brutalidade direta e a supremacia corporal, onde peso, impacto e imposição física resolvem o combate. Temidos pelo potencial de destruição que sua estrutura corporal aparenta.',
-        skills: ['Fundamentos do Wrestling', 'Constituição Titânica', 'Brutalizador', 'Fúria do Titã (Merecimento/Mercado)', 'Avanço Irrefreável (Merecimento/Mercado)']
+        skills: ['Fundamentos do Wrestling', 'Constituição Titânica', 'Brutalizador', 'Fúria do Titã (Merecimento/Mercado - R$ 15,00 )', 'Avanço Irrefreável (Merecimento/Mercado - R$ 15,00)']
       },
       {
         title: 'Linebacker dos Bullhorns — R$ 25,00',
@@ -436,7 +436,7 @@ const PACOTES_DATA = {
         img: 'https://i.imgur.com/deIyDhW.jpeg',
         imgPos: 'center 30%',
         desc: 'O Linebacker dos Bullhorns personifica energia explosiva e agilidade atlética. Com 1,75m e musculatura definida, sua vantagem é a velocidade de reação e capacidade de cobrir grandes distâncias em segundos, sendo um dos atletas mais rápidos do time.',
-        skills: ['Wrestling Intermediário', 'Atleta em Ascensão', 'Segundo Vento', 'Salvador da Pátria (Merecimento/Mercado)', 'Superman Punch (Merecimento/Mercado)']
+        skills: ['Wrestling Intermediário', 'Atleta em Ascensão', 'Segundo Vento', 'Salvador da Pátria (Merecimento/Mercado - R$ 15,00)', 'Superman Punch (Merecimento/Mercado - R$ 15,00)']
       },
     ],
     bullies: [
@@ -448,7 +448,7 @@ const PACOTES_DATA = {
         img: 'https://i.imgur.com/MlJOJ1U.jpeg',
         imgPos: 'center 20%',
         desc: 'Combatente sinuoso e ardiloso, sem apego a regras. Especialista em armadilhas improvisadas e controle estratégico do perímetro, sabotando a mobilidade inimiga antes mesmo dos golpes. Usa artefatos inusitados para ludibriar adversários.',
-        skills: ['Arsenal de Pegadinhas', 'Armadilheiro', 'Reposicionamento Tático', 'Presentinho Perverso (Merecimento/Mercado)', 'Suporte de Combate (Merecimento/Mercado)']
+        skills: ['Arsenal de Pegadinhas', 'Armadilheiro', 'Reposicionamento Tático', 'Presentinho Perverso (Merecimento/Mercado - R$ 15,00)', 'Suporte de Combate (Merecimento/Mercado - R$ 15,00)']
       },
       {
         title: 'Gigante dos Bullies — R$ 25,00',
@@ -458,7 +458,7 @@ const PACOTES_DATA = {
         img: 'https://i.imgur.com/OMBE0IB.jpeg',
         imgPos: 'center 15%',
         desc: 'Personificação da força bruta. Com 1,80m e físico parrudo, usa peso e táticas trapaceiras para encurralar adversários. Protege o estacionamento contra incursões, garantindo que ninguém cruze os limites sem pagar o preço.',
-        skills: ['Abraço de Urso', 'Ataque Surpresa', 'Trapaceiro de Bullworth', 'Covardia Matinal (Merecimento/Mercado)', 'Casca Grossa (Merecimento/Mercado)']
+        skills: ['Abraço de Urso', 'Ataque Surpresa', 'Trapaceiro de Bullworth', 'Covardia Matinal (Merecimento/Mercado - R$ 15,00)', 'Casca Grossa (Merecimento/Mercado - R$ 15,00)']
       },
     ],
     nerds: [
@@ -470,7 +470,7 @@ const PACOTES_DATA = {
         img: 'https://i.imgur.com/BfJAN85.jpeg',
         imgPos: 'center 25%',
         desc: 'Clássico nerd que levou RPG a sério demais. Baixinho e frágil, compensa a falta de músculos com inteligência genial. Em vez de confrontos diretos, usa conhecimento científico e criatividade para virar o jogo à distância.',
-        skills: ['Mestrando a Química', 'Palavra de Poder', 'Fórmula da Coceira', 'Feitiço do Extintor (Merecimento/Mercado)', 'Poção da Velocidade (Merecimento/Mercado)']
+        skills: ['Mestrando a Química', 'Palavra de Poder', 'Fórmula da Coceira', 'Feitiço do Extintor (Merecimento/Mercado - R$ 15,00)', 'Poção da Velocidade (Merecimento/Mercado - R$ 15,00)']
       },
       {
         title: 'Hacker do Campus — R$ 25,00',
@@ -492,7 +492,7 @@ const PACOTES_DATA = {
         img: 'https://i.imgur.com/idUgJ0l.jpeg',
         imgPos: 'center 20%',
         desc: 'Linha de frente do combate em pé. Busca espaço com combinações rápidas, posicionamento rígido e precisão. Especialista em ler movimentos do adversário para ditar o ritmo, quebrar defesas e buscar o nocaute.',
-        skills: ['Nobre Arte', 'Pesadelo dos Ringues', 'Agilidade Combativa', 'Combinações de Boxe (Merecimento/Mercado)', 'Reflexos Apurados (Merecimento/Mercado)']
+        skills: ['Nobre Arte', 'Pesadelo dos Ringues', 'Agilidade Combativa', 'Combinações de Boxe (Merecimento/Mercado - R$ 15,00)', 'Reflexos Apurados (Merecimento/Mercado - R$ 15,00)']
       },
       {
         title: 'Diplomata Ilustre — R$ 25,00',
@@ -514,7 +514,7 @@ const PACOTES_DATA = {
         img: 'https://i.imgur.com/yPWEYUL.png',
         imgPos: 'center 25%',
         desc: 'Combatente perigoso e sanguinário que dita ritmo avassalador. Prioriza causar dano máximo com ofensiva perfeita, usando golpes poderosos para subjugar adversários pela força bruta e persistência.',
-        skills: ['Nak Muay', 'Sanguinário', 'Joelhada Voadora', 'Combo Descolado (Merecimento/Mercado)', 'Cotovelada Giratória (Merecimento/Mercado)']
+        skills: ['Nak Muay', 'Sanguinário', 'Joelhada Voadora', 'Combo Descolado (Merecimento/Mercado - R$ 15,00)', 'Cotovelada Giratória (Merecimento/Mercado - R$ 15,00)']
       },
       {
         title: 'Protetor do Beco — R$ 25,00',
@@ -536,7 +536,7 @@ const PACOTES_DATA = {
         img: 'https://i.imgur.com/rIAUdSY.jpeg',
         imgPos: 'center 20%',
         desc: 'Carisma magnético e brilho natural. Atrai olhares e conquista atenção com facilidade. Sua presença dita o ritmo social, permitindo conseguir favores, desviar atenções e usar a popularidade como ferramenta de influência.',
-        skills: ['Influencer de Bullworth', 'Tratamento VIP', 'Língua Afiada', 'Spray de Pimenta (Merecimento/Mercado)', 'Megafone (Merecimento/Mercado)']
+        skills: ['Influencer de Bullworth', 'Tratamento VIP', 'Língua Afiada', 'Spray de Pimenta (Merecimento/Mercado - R$ 15,00)', 'Megafone (Merecimento/Mercado - R$ 15,00)']
       },
     ],
     press: [
@@ -548,7 +548,7 @@ const PACOTES_DATA = {
         img: 'https://i.imgur.com/RNk7x9y.jpeg',
         imgPos: 'center 25%',
         desc: 'Olhos e ouvidos dos bastidores. Munido de equipamentos tecnológicos e perspicácia aguçada, não busca confronto físico, mas controle absoluto das narrativas. Registra deslizes e molda a opinião pública.',
-        skills: ['Edição de Fatos', 'Microfone Oculto', 'Selfie Stick', 'Óculos Gravador (Merecimento/Mercado)', 'Contato de Emergência (Merecimento/Mercado)']
+        skills: ['Edição de Fatos', 'Microfone Oculto', 'Selfie Stick', 'Óculos Gravador (Merecimento/Mercado - R$ 15,00)', 'Contato de Emergência (Merecimento/Mercado - R$ 15,00)']
       },
     ],
   }
