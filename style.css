@@ -1693,7 +1693,7 @@ a,button,.fic,.priv-tab,.pacote-tab,.f-filter-btn,.nav-item a,.modal-close,.disc
   .sidebar {
     position:fixed; bottom:0; left:0; right:0; width:100%;
     flex-direction:row; height:52px; padding:0;
-    border-right:none; border-top:1px solid rgba(232,160,32,.3); z-index:200;
+    border-right:none; border-top:1px solid rgba(232,160,32,.3); z-index:200;justify-content:center;
   }
   .sidebar-logo-wrap,.sidebar-bottom { display:none; }
   .nav-list { flex-direction:row; width:100%; gap:0; }
